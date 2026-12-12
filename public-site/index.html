@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UNIMIX — 전공을 섞는 대학생 네트워크 · 첫 모임 12-30(수)</title>
-<meta name="description" content="다른 전공 학생과 외국인 유학생이 만나 스터디·프로젝트·언어 교환 모임을 직접 만드는 대학생 네트워크 UNIMIX. 첫 모임 2026-12-30(수) 18:30, 단국대학교 죽전캠퍼스, 무료.">
+<meta name="description" content="전공과 학교가 다른 대학생이 만나고, 모임 참여와 개인의 성과로 등급이 오르는 대학생 네트워크 서비스 UNIMIX. 단국대에서 시작해 전국 대학생을 잇습니다. 첫 모임 2026-12-30(수) 18:30, 단국대학교 죽전캠퍼스, 무료.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Nanum+Myeongjo:wght@800&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Archivo:wdth,wght@112,800&display=swap" rel="stylesheet">
@@ -137,6 +137,28 @@
   .lb .nx { right:12px; top:50%; transform:translateY(-50%); }
   .lb[data-single] .pv, .lb[data-single] .nx { display:none; }
 
+  /* 가독성 조정 (2026-12-12 정규 님) — 글자 키우기·줄 길이 줄이기·핵심 강조. 휴대폰 규칙은 아래 @media가 이어서 덮음 */
+  body { font-size:17px; line-height:1.75; }
+  .hero .def { font-size:21px; line-height:1.65; }
+  .facts .k { font-size:14px; font-weight:600; letter-spacing:.02em; }
+  .facts b { font-size:19px; } .facts small { font-size:15px; }
+  .bigdate .d { font-size:60px; } .bigdate .t { font-size:19px; } .bigdate .t small { font-size:14px; }
+  .flow li { font-size:17px; padding:12px 0; } .flow .tm { font-size:15px; }
+  .by { font-size:16.5px; } .by .k { font-size:14px; font-weight:600; }
+  .btn { font-size:17px; padding:14px 26px; } .apply span { font-size:15px; } .apply span b { color:var(--ink); }
+  .asknote { font-size:16px; }
+  section.s { padding:80px 0; }
+  .sh { grid-template-columns:160px 1fr; margin-bottom:32px; } .sh .no { font-size:13px; }
+  .body { margin-left:184px; max-width:860px; }
+  .body p { font-size:17.5px; }
+  h3 { font-size:21px; }
+  table { font-size:16.5px; } td.d { font-size:16px; } th, td { padding:13px 14px 13px 0; }
+  .card { padding:22px 24px; } .card b { font-size:26px; } .card p { font-size:16.5px; }
+  ul.plain li { font-size:17px; padding:11px 0 11px 20px; } ul.plain li::before { top:24px; }
+  figcaption { font-size:14.5px; } .src { font-size:14px; } .zones span { font-size:14.5px; padding:2px 12px; }
+  .contact span { font-size:12px; } .contact b { font-size:17.5px; } .contact p { font-size:16px; }
+  .hl { background:linear-gradient(transparent 58%, rgba(244,198,59,.55) 0); font-weight:600; padding:0 1px; }
+
   @media (max-width: 860px) {
     .hero .grid { grid-template-columns:1fr; gap:0; }
     .hero .side { display:none; }
@@ -209,7 +231,7 @@
         <p class="kicker">UNIMIX · 전공을 섞는 대학생 네트워크</p>
         <h1 class="bh">다른 전공은<br>어디서 만나지?</h1>
         <p class="en">Where do you meet other majors?</p>
-        <p class="def"><b>UNIMIX</b>는 다른 전공 학생과 외국인 유학생이 만나, 스터디·프로젝트·언어 교환 같은 모임을 직접 만들도록 돕는 학생 네트워크입니다. 그 첫 모임을 엽니다.</p>
+        <p class="def"><b>UNIMIX</b>는 전공과 학교가 다른 대학생이 오프라인에서 만나고, <span class="hl">모임 참여와 개인의 성과가 쌓일수록 등급이 오르는</span> 대학생 네트워크 서비스입니다. 단국대에서 시작해 <span class="hl">전국 대학생을 잇습니다</span>. 그 첫 모임을 엽니다.</p>
 
         <div class="facts">
           <div class="date"><span class="k">일시</span>
@@ -227,12 +249,12 @@
 
         <div class="by">
           <span class="k">만든 사람</span><span><b>송재혁</b> 무역학과 4학년<br><b>이정규</b> 경영학부 3학년<br><span style="color:var(--sub);font-size:14px">학교 동아리나 외부 단체가 아닌, 학생 두 사람이 직접 준비하는 모임입니다.</span></span>
-          <span class="k">그다음</span><span>첫 모임은 시작입니다. 겨울방학 동안 2~3주마다 모임을 이어 가며 참여 기록을 쌓고, <b>늦어도 2027년 3월에는 학교 간 교류 서비스</b>로 넓힙니다.</span>
+          <span class="k">그다음</span><span>첫 모임은 시작입니다. 겨울방학 동안 <span class="hl">2~3주마다 모임을 이어 가며</span> 참여 기록을 쌓고, <b>늦어도 2027년 3월에는 등급과 활동 기록을 확인하는 서비스</b>를 시작해 다른 학교, 전국으로 넓힙니다.</span>
         </div>
 
         <div class="apply">
           <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd8WgYSBXaaplnbtxhmHF4RMC307EVzj63r7DrVt1T85HT-uQ/viewform" target="_blank" rel="noopener">참가 신청 (구글 폼)</a>
-          <span>사전 참가 신청 12-24(목)까지 · 그 뒤에는 현장 참가 신청</span>
+          <span><b>사전 참가 신청 12-24(목)까지</b> · 그 뒤에는 현장 참가 신청</span>
         </div>
 
         <p class="asknote"><b>교수님께</b> — 첫 모임 날 강의실 사용과 수업·학과 공지 한 번을 여쭙고자 합니다. 자세한 내용은 찾아뵙고 말씀드리겠습니다.</p>
@@ -248,12 +270,20 @@
     <div class="body">
       <p class="vision">전공은 나눠 배워도,<br>사람은 섞여야 한다.</p>
       <p>학과·동아리 활동은 아는 사람 중심이라, 다른 전공 학생을 만날 통로가 거의 없습니다. 무역학과 학생이 AI 창업에 관심이 있어도 디자인·컴퓨터공학 학생을 만날 방법이 마땅치 않습니다.</p>
+      <h3>등급</h3>
+      <p>등급은 학교 성적이 아니라 세 가지로 오릅니다.</p>
+      <ul class="plain">
+        <li><b>UNIMIX 모임 참여</b></li>
+        <li><b>우리 프로그램(골든벨·전공 대전 등)의 성과</b></li>
+        <li><b>학교 밖에서 쌓은 개인의 성과</b></li>
+      </ul>
+      <p style="margin-top:12px">남과 순위를 비교하기보다 <span class="hl">내가 올라온 길</span>을 보여 줍니다. 세부 기준은 베타 동안 정합니다.</p>
       <h3>운영 원칙</h3>
       <ul class="plain">
         <li>팀은 운영진이 짜 주지 않습니다. 참가자가 모임을 직접 만들어 UNIMIX에 등록하면, 다음 모임에서 그동안 한 것을 나누고 필요한 사람을 새로 찾으며 이어 갑니다.</li>
         <li>처음은 정해진 자리로 어색함을 풀고, 그다음 자유 교류로 넘어갑니다.</li>
         <li>만남의 열쇠는 이름표의 두 칸 — 줄 수 있는 것(GIVE)과 얻고 싶은 것(GET)입니다.</li>
-        <li>학교 한 곳에서 시작해 학교 간 교류로 넓히고, 외국인 유학생도 처음부터 함께합니다.</li>
+        <li>단국대에서 시작해 다른 학교, 전국 대학생으로 넓히고, 외국인 유학생도 처음부터 함께합니다.</li>
       </ul>
     </div>
   </div></section>
@@ -321,7 +351,7 @@
           <tr><td class="d">12-26(토)</td><td>신청자에게 건물·호실 안내</td></tr>
           <tr class="key"><td class="d">12-30(수)</td><td>첫 모임 — 18:00 입장, 18:30~20:00, 단국대학교 죽전캠퍼스</td></tr>
           <tr><td class="d">2027년 1월부터</td><td>2~3주마다 모임을 이어 갑니다. 날짜는 참가 신청자에게 메일과 인스타그램으로 알립니다.</td></tr>
-          <tr><td class="d">늦어도 2027년 3월</td><td>학교 간 교류 서비스 시작, 서비스 이름은 첫 참가자 투표로 정합니다</td></tr>
+          <tr><td class="d">늦어도 2027년 3월</td><td>등급과 활동 기록을 확인하는 서비스 시작, 다른 학교와 교류로 넓혀 전국으로. 서비스 이름은 첫 참가자 투표로 정합니다</td></tr>
         </tbody>
       </table>
     </div>
