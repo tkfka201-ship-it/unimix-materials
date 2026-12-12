@@ -180,6 +180,11 @@
     dialog.lb { display:none !important; }
   }
   .print-only { display:none; }
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:2px solid var(--ink);padding-top:16px;margin-top:28px}
+  .contact span{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--sub);margin-bottom:6px}
+  .contact b{display:block;font-size:16px;line-height:1.7}.contact p{margin:0 0 6px;font-weight:600;font-size:15px;line-height:1.6}
+  .contact a{color:inherit;text-decoration:none}
+  @media (max-width:640px){.contact{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -328,13 +333,15 @@
     <div class="body">
       <table>
         <tbody>
-          <tr><td style="width:120px;color:var(--sub)">운영</td><td><b>송재혁</b> · 무역학과 4학년<br><b>이정규</b> · 경영학부 3학년</td></tr>
-          <tr><td style="width:120px;color:var(--sub)">연락</td><td><b>이정규</b> · <a href="tel:01063901689">010-6390-1689</a> · <a href="mailto:unimix.meetup@gmail.com">unimix.meetup@gmail.com</a></td></tr>
-          <tr><td style="color:var(--sub)">소속</td><td>단체 소속 없음 — 학생 두 사람이 직접 준비하는 모임입니다. 학교 공식 동아리나 외부 단체가 아닙니다.</td></tr>
+          <tr><td style="width:120px;color:var(--sub)">소속</td><td>단체 소속 없음 — 학생 두 사람이 직접 준비하는 모임입니다. 학교 공식 동아리나 외부 단체가 아닙니다.</td></tr>
           <tr><td style="color:var(--sub)">비용</td><td>학교에 비용을 요청하지 않습니다. 인쇄·물품은 운영진이 부담하고, 음료·다과는 학교 앞 가게와 기업의 물품 후원을 찾고 있습니다.</td></tr>
           <tr><td style="color:var(--sub)">만드는 방식</td><td>포스터·영상·이름표 같은 자료는 AI 도구로 만들고, 내용과 날짜는 두 사람이 확인해 정합니다.</td></tr>
         </tbody>
       </table>
+      <div class="contact">
+        <div><span>운영 · ORGANIZERS</span><b>이정규 · 경영학부 3학년</b><b>송재혁 · 무역학과 4학년</b></div>
+        <div><span>회신 · REPLY</span><p>메일이나 전화로 연락 주시면<br>바로 답드리겠습니다.</p><b>이정규 · <a href="tel:01063901689">010-6390-1689</a></b><b><a href="mailto:unimix.meetup@gmail.com">unimix.meetup@gmail.com</a></b></div>
+      </div>
       <div class="apply">
         <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd8WgYSBXaaplnbtxhmHF4RMC307EVzj63r7DrVt1T85HT-uQ/viewform" target="_blank" rel="noopener">참가 신청 (구글 폼)</a>
         <span>사전 참가 신청 12-24(목)까지</span>
