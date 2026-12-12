@@ -151,6 +151,9 @@
   .lad div:nth-of-type(3){ background:#5b6a8c; color:#fff; padding-top:6.5mm; } .lad div:nth-of-type(3) b, .lad div:nth-of-type(3) small { color:#e3e7f0; }
   .lad div:nth-of-type(4){ background:var(--ink); color:#fff; padding-top:9mm; } .lad div:nth-of-type(4) b, .lad div:nth-of-type(4) small { color:#cfd5e2; }
   .vision { margin-top:3.5mm; padding:2mm 0 2mm 5mm; } .page:first-of-type h2 { margin:4.5mm 0 2mm; }
+  body { word-break:keep-all; overflow-wrap:anywhere; }
+  .fact .num { padding:2.5mm 5mm; } .fact .num b { font-size:20pt; } .page:first-of-type .lead { margin-top:3mm; }
+  .page:first-of-type .grade { margin-top:3mm; padding:3mm 5mm; } .page:first-of-type .lad { margin:2mm 0; } .page:first-of-type .src { margin-top:1.2mm; }
 </style>
 </head>
 <body>
@@ -181,7 +184,7 @@ document.getElementById('doc').innerHTML = `
   ${HD("ABOUT")}
   <p class="no">01 · 무엇을, 왜</p>
   <h1 class="my">다른 전공 학생과 유학생이<br>만나는 자리를 엽니다</h1>
-  <p class="lead">${BRAND.name}는 전공과 학교가 다른 대학생이 오프라인에서 만나고, <span class="hl">모임 참여와 개인의 성과가 쌓일수록 등급이 오르는</span> 대학생 네트워크 서비스입니다. 단국대에서 시작해 <span class="hl">전국 대학생을 잇습니다</span>. 첫 모임은 2026년 12월 30일(수) 단국대학교 죽전캠퍼스에서 엽니다.</p>
+  <p class="lead">${BRAND.name}는 전공과 학교가 다른 대학생이 오프라인에서 만나고,<br><span class="hl">모임 참여와 개인의 성과가 쌓일수록 등급이 오르는</span> 대학생 네트워크 서비스입니다.<br>단국대에서 시작해 <span class="hl">전국 대학생을 잇습니다</span>.<br>첫 모임은 <b>2026년 12월 30일(수)</b> 단국대학교 죽전캠퍼스에서 엽니다.</p>
   <div class="grade">
     <div class="gh"><b>등급</b><span>학교 성적이 아니라, 아래 세 가지로 오릅니다</span></div>
     <div class="g3">
@@ -205,7 +208,7 @@ document.getElementById('doc').innerHTML = `
   <h2>운영<small>ORGANIZERS</small></h2>
   <table>
     <tr><th>운영</th><td><b>이정규</b> · 경영학부 3학년 &nbsp;&nbsp; <b>송재혁</b> · 무역학과 4학년</td></tr>
-    <tr><th>소속·비용</th><td>단체 소속 없음 · 참가비 무료 <small>— 학생 두 사람이 직접 준비하며, 학교 공식 동아리나 외부 단체가 아닙니다.</small></td></tr>
+    <tr><th>소속·비용</th><td>단체 소속 없음 · 참가비 무료 <small>— 학생 두 사람이 직접 준비합니다</small></td></tr>
   </table>
   ${FT(1)}
 </section>
@@ -217,9 +220,9 @@ document.getElementById('doc').innerHTML = `
 
   <h2>90분 흐름<small>PROGRAM</small></h2>
   <div class="steps">
-    <div class="step"><span class="tm"><i style="background:var(--r)"></i>18:30 – 19:10</span><b>테이블 대화</b><p>관심사별 8명 테이블에 앉아 <span class="hl">질문 카드로 대화</span>를 시작합니다. 처음 10분은 모임 소개와 참가 규칙·개인정보 안내입니다.</p></div>
-    <div class="step"><span class="tm"><i style="background:var(--b)"></i>19:10 – 19:50</span><b>자유 교류</b><p>자리를 풀고 <span class="hl">이름표의 GIVE / GET을 보며</span> 맞는 사람을 찾아갑니다. 창업·취업·스터디·언어 교환·정보 공유 구역으로 나뉩니다. 혼자 있는 학생은 운영진이 먼저 다른 무리에 이어 줍니다.</p></div>
-    <div class="step"><span class="tm"><i style="background:var(--g)"></i>19:50 – 20:00</span><b>모임 등록</b><p>그 자리에서 생긴 스터디·프로젝트·언어 교환 모임을 <span class="hl">QR로 등록</span>합니다. 등록한 모임은 <span style="font-weight:600">다음 모임에서</span> 그동안 한 것을 나누고, 필요한 사람을 새로 찾으며 이어 갑니다.</p></div>
+    <div class="step"><span class="tm"><i style="background:var(--r)"></i>18:30 – 19:10</span><b>테이블 대화</b><p>관심사별 8명 테이블에 앉아 <span class="hl">질문 카드로 대화</span>를 시작합니다.<br>처음 10분은 모임 소개와 참가 규칙·개인정보 안내입니다.</p></div>
+    <div class="step"><span class="tm"><i style="background:var(--b)"></i>19:10 – 19:50</span><b>자유 교류</b><p>자리를 풀고 <span class="hl">이름표의 GIVE / GET을 보며</span> 맞는 사람을 찾아갑니다.<br>창업·취업·스터디·언어 교환·정보 공유 구역으로 나뉩니다.<br>혼자 있는 학생은 운영진이 먼저 다른 무리에 이어 줍니다.</p></div>
+    <div class="step"><span class="tm"><i style="background:var(--g)"></i>19:50 – 20:00</span><b>모임 등록</b><p>그 자리에서 생긴 스터디·프로젝트·언어 교환 모임을 <span class="hl">QR로 등록</span>합니다.<br>등록한 모임은 <span style="font-weight:600">다음 모임에서</span> 그동안 한 것을 나누고, 필요한 사람을 새로 찾으며 이어 갑니다.</p></div>
   </div>
 
   <h2>이름표 — GIVE와 GET 두 칸<small>NAME TAG</small></h2>
@@ -227,8 +230,9 @@ document.getElementById('doc').innerHTML = `
     <div style="padding:2mm">${TAG}</div>
     <div>
       <p><b>GIVE</b> · 줄 수 있는 것<br><b>GET</b> · 얻고 싶은 것</p>
-      <p style="margin-top:3mm">예를 들어 <b>기획할 수 있고 개발자가 필요한 학생</b>과 <b>개발할 수 있고 기획자가 필요한 학생</b>이 이름표를 보고 서로를 찾습니다. 영어를 줄 수 있는 유학생과 영어를 배우고 싶은 한국 학생도 마찬가지입니다.</p>
-      <p style="margin-top:3mm">이름표는 참가 신청 폼 답으로 미리 인쇄해 목걸이 케이스에 넣고, 현장 참가 신청자만 펜으로 씁니다.</p>
+      <p style="margin-top:3mm">예를 들어 <b>기획할 수 있고 개발자가 필요한 학생</b>과 <b>개발할 수 있고 기획자가 필요한 학생</b>이 이름표를 보고 서로를 찾습니다.</p>
+      <p style="margin-top:2mm">영어를 줄 수 있는 유학생과 영어를 배우고 싶은 한국 학생도 마찬가지입니다.</p>
+      <p style="margin-top:3mm">이름표는 참가 신청 폼 답으로 미리 인쇄해 목걸이 케이스에 넣습니다.<br>현장 참가 신청자만 펜으로 씁니다.</p>
       <p class="src" style="margin-top:2mm">실제 크기 100 × 70 mm · 예시 인물은 가상</p>
     </div>
   </div>
@@ -236,9 +240,9 @@ document.getElementById('doc').innerHTML = `
   <h2>안전 규칙<small>RULES</small></h2>
   <div class="rules">
     <div><b>01</b><span>술 없는 자리입니다. 음료와 간단한 다과만 둡니다.</span></div>
-    <div><b>02</b><span>괴롭힘은 금지하며, 운영진이 신고를 받아 바로 대응합니다.</span></div>
+    <div><b>02</b><span>괴롭힘은 금지합니다.<br>운영진이 신고를 받아 바로 대응합니다.</span></div>
     <div><b>03</b><span>이성적 접근을 금지합니다.</span></div>
-    <div><b>04</b><span>개인정보는 동의를 받아 수집하고, 마지막 참석일부터 1년(참석하지 않았으면 신청일부터 1년), 처음 신청일부터 최대 3년 보관합니다.</span></div>
+    <div><b>04</b><span>개인정보는 동의를 받아 수집합니다.<br><small>보관: 마지막 참석일(없으면 신청일)부터 1년, 최대 3년</small></span></div>
   </div>
   ${FT(2)}
 </section>
@@ -261,8 +265,8 @@ document.getElementById('doc').innerHTML = `
 
   <div class="ask"><span class="n">2</span><div>
     <h3>수업·학과 공지</h3>
-    <ul><li>수업 공지나 학과 단체방에 아래 문구를 한 번 전해 주실 수 있을지 여쭙습니다. 그대로 쓰셔도 되고 줄이셔도 됩니다.</li></ul>
-    <div class="notice"><span class="lb">공지 문구</span>[공지] 기말고사 끝나고 12-30(수) 18:30, 전공 상관없이 다른 과 학생·유학생을 만나는 무료 네트워크 모임 UNIMIX가 죽전캠퍼스에서 열립니다. 시험 기간에도 참가 신청만 미리 해 두면 됩니다. 참가 신청: https://docs.google.com/forms/d/e/1FAIpQLSd8WgYSBXaaplnbtxhmHF4RMC307EVzj63r7DrVt1T85HT-uQ/viewform</div>
+    <ul><li>수업 공지나 학과 단체방에 아래 문구를 <span class="hl">한 번 전해 주실 수 있을지</span> 여쭙습니다.<br><small>그대로 쓰셔도 되고 줄이셔도 됩니다.</small></li></ul>
+    <div class="notice"><span class="lb">공지 문구</span>[공지] 기말고사 끝나고 12-30(수) 18:30, 전공 상관없이 다른 과 학생·유학생을 만나는 무료 네트워크 모임 UNIMIX가 죽전캠퍼스에서 열립니다. 시험 기간에도 참가 신청만 미리 해 두면 됩니다.<br>참가 신청: https://docs.google.com/forms/d/e/1FAIpQLSd8WgYSBXaaplnbtxhmHF4RMC307EVzj63r7DrVt1T85HT-uQ/viewform</div>
   </div></div>
 
   <div class="ask"><span class="n">·</span><div>
