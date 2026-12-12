@@ -207,6 +207,8 @@
   .contact b{display:block;font-size:16px;line-height:1.7}.contact p{margin:0 0 6px;font-weight:600;font-size:15px;line-height:1.6}
   .contact a{color:inherit;text-decoration:none}
   @media (max-width:640px){.contact{grid-template-columns:1fr}}
+  .grade3 { margin:6px 0 4px; } .grade3 .card { border-top:3px solid var(--ink); } .grade3 .card b { font-size:22px; } .grade3 .card p { color:var(--sub); font-size:15px; }
+  .card p .hl, .card p b { font-weight:600; }
 </style>
 </head>
 <body>
@@ -272,12 +274,12 @@
       <p>학과·동아리 활동은 아는 사람 중심이라, <span class="hl">다른 전공 학생을 만날 통로가 거의 없습니다.</span></p>
       <p>예: 무역학과 학생이 AI 창업에 관심이 있어도, 디자인·컴퓨터공학 학생을 만날 방법이 마땅치 않습니다.</p>
       <h3>등급</h3>
-      <p>등급은 학교 성적이 아니라 세 가지로 오릅니다.</p>
-      <ul class="plain">
-        <li><b>UNIMIX 모임 참여</b></li>
-        <li><b>우리 프로그램(골든벨·전공 대전 등)의 성과</b></li>
-        <li><b>학교 밖에서 쌓은 개인의 성과</b></li>
-      </ul>
+      <p>등급은 <span class="hl">학교 성적이 아니라</span> 세 가지로 오릅니다.</p>
+      <div class="cols3 keep grade3">
+        <div class="card"><span class="tm">01</span><b>모임 참여</b><p>UNIMIX 모임에 나온 기록</p></div>
+        <div class="card"><span class="tm">02</span><b>우리 프로그램 성과</b><p>골든벨·전공 대전 등</p></div>
+        <div class="card"><span class="tm">03</span><b>개인의 성과</b><p>학교 밖에서 쌓은 것</p></div>
+      </div>
       <p style="margin-top:12px">남과 순위를 비교하기보다 <span class="hl">내가 올라온 길</span>을 보여 줍니다. 세부 기준은 베타 동안 정합니다.</p>
       <h3>운영 원칙</h3>
       <ul class="plain">
@@ -295,10 +297,10 @@
     <div class="body">
       <p style="margin-bottom:18px">12월 30일(수) 18:00 입장, 18:30부터 20:00까지 90분입니다.</p>
       <div class="cols3">
-        <div class="card"><span class="tm"><i style="background:var(--r)"></i>18:30 – 19:10</span><b>테이블 대화</b><p>관심사별 8명 테이블에서 질문 카드로 대화를 시작합니다. 처음 10분은 모임 소개와 참가 규칙·개인정보 안내입니다.</p></div>
-        <div class="card"><span class="tm"><i style="background:var(--b)"></i>19:10 – 19:50</span><b>자유 교류</b><p>자리를 풀고 이름표의 GIVE·GET을 보며 맞는 사람을 찾아갑니다. 목적별 구역으로 나뉘고, 혼자 있는 학생은 운영진이 먼저 다른 무리에 이어 줍니다.</p>
+        <div class="card"><span class="tm"><i style="background:var(--r)"></i>18:30 – 19:10</span><b>테이블 대화</b><p>관심사별 8명 테이블에서 <span class="hl">질문 카드로 대화</span>를 시작합니다.<br>처음 10분은 모임 소개와 참가 규칙·개인정보 안내입니다.</p></div>
+        <div class="card"><span class="tm"><i style="background:var(--b)"></i>19:10 – 19:50</span><b>자유 교류</b><p>자리를 풀고 <span class="hl">이름표의 GIVE·GET을 보며</span> 맞는 사람을 찾아갑니다.<br>목적별 구역으로 나뉘고, 혼자 있는 학생은 운영진이 먼저 다른 무리에 이어 줍니다.</p>
           <div class="zones"><span>창업</span><span>취업</span><span>스터디</span><span>언어 교환</span><span>정보 공유</span></div></div>
-        <div class="card"><span class="tm"><i style="background:var(--g)"></i>19:50 – 20:00</span><b>모임 등록</b><p>그 자리에서 생긴 스터디·프로젝트·언어 교환 모임을 QR로 등록합니다. 등록한 모임은 다음 모임에서 그동안 한 것을 나누고, 필요한 사람을 새로 찾으며 이어 갑니다.</p></div>
+        <div class="card"><span class="tm"><i style="background:var(--g)"></i>19:50 – 20:00</span><b>모임 등록</b><p>그 자리에서 생긴 스터디·프로젝트·언어 교환 모임을 <span class="hl">QR로 등록</span>합니다.<br>등록한 모임은 <span style="font-weight:600">다음 모임에서</span> 그동안 한 것을 나누고, 필요한 사람을 새로 찾으며 이어 갑니다.</p></div>
       </div>
       <h3>안전 규칙</h3>
       <ul class="plain">
@@ -334,11 +336,11 @@
 
       <h3>이름표와 질문 카드</h3>
       <div class="tagcard">
-        <figure class="zoom r-tag"><img src="./assets/name-tag.jpg" data-full="./assets/full/name-tag.jpg" alt="이름표: 이름·전공, GIVE 영어 회화, GET 앱 만들 개발자를 손글씨로 쓴 예시" width="900" height="630"><figcaption>이름표 — 참가 신청 폼 답(닉네임·GIVE 한 줄·GET 한 줄)으로 미리 인쇄해 목걸이 케이스에 넣습니다. 현장 참가 신청자만 펜으로 씁니다.<span class="spec">100×70mm</span></figcaption></figure>
-        <figure class="zoom r-card"><img src="./assets/question-card.jpg" data-full="./assets/full/question-card.jpg" alt="질문 카드: 이름표의 GIVE 하나를 골라 조금 더 알려 주세요, 영어 번역 포함" width="900" height="550"><figcaption>질문 카드 — 테이블마다 한 벌, 질문 20개(한국어·영어)<span class="spec">90×55mm</span></figcaption></figure>
+        <figure class="zoom r-tag"><img src="./assets/name-tag.jpg" data-full="./assets/full/name-tag.jpg" alt="이름표: 이름·전공, GIVE 영어 회화, GET 앱 만들 개발자를 손글씨로 쓴 예시" width="900" height="630"><figcaption><b>이름표</b> — 참가 신청 폼 답(닉네임·GIVE 한 줄·GET 한 줄)으로 미리 인쇄해 목걸이 케이스에 넣습니다.<br>현장 참가 신청자만 펜으로 씁니다.<span class="spec">100×70mm</span></figcaption></figure>
+        <figure class="zoom r-card"><img src="./assets/question-card.jpg" data-full="./assets/full/question-card.jpg" alt="질문 카드: 이름표의 GIVE 하나를 골라 조금 더 알려 주세요, 영어 번역 포함" width="900" height="550"><figcaption><b>질문 카드</b> — 테이블마다 한 벌, 질문 20개(한국어·영어)<span class="spec">90×55mm</span></figcaption></figure>
       </div>
       <div class="gglist"><span><span class="gg"><i style="background:var(--b)"></i>GIVE</span> 줄 수 있는 것 · I can offer</span><span><span class="gg"><i style="background:var(--r)"></i>GET</span> 얻고 싶은 것 · I&#39;m looking for</span></div>
-      <p class="src">예: GIVE 기획 / GET 개발자인 학생과 GIVE 개발 / GET 기획자인 학생이 이름표를 보고 서로를 찾습니다. 영어를 줄 수 있는 유학생과 영어를 배우고 싶은 한국 학생도 마찬가지입니다.</p>
+      <p style="margin-top:14px">예: <b>GIVE 기획 / GET 개발자</b>인 학생과 <b>GIVE 개발 / GET 기획자</b>인 학생이 <span class="hl">이름표를 보고 서로를 찾습니다.</span><br>영어를 줄 수 있는 유학생과 영어를 배우고 싶은 한국 학생도 마찬가지입니다.</p>
     </div>
   </div></section>
 
