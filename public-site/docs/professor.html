@@ -139,6 +139,18 @@
   .fact .num { padding:3mm 5mm; } .fact .num b { font-size:22pt; }
   .page:first-of-type h2 { margin:6mm 0 2.5mm; }
   .page:first-of-type th, .page:first-of-type td { padding:1.8mm 0; } .page:first-of-type th { padding-top:2.3mm; }
+  .lad { display:grid; grid-template-columns:auto repeat(4,1fr); gap:1.5mm; align-items:end; margin:2.5mm 0; }
+  .lad .lt { font-size:8pt; color:var(--sub); align-self:center; padding-right:1.5mm; }
+  .lad div { background:#fff; border:.2mm solid #d5d7dc; border-top:.8mm solid var(--ink); padding:1.5mm 2mm; font-size:8.5pt; font-weight:600; line-height:1.35; }
+  .lad div:nth-of-type(1){ border-top-color:var(--faint); } .lad div:nth-of-type(2){ padding-top:3mm; } .lad div:nth-of-type(3){ padding-top:4.5mm; } .lad div:nth-of-type(4){ padding-top:6mm; }
+  .lad b { display:block; font-family:"IBM Plex Mono",monospace; font-size:7pt; color:var(--sub); font-weight:500; }
+  .lad small { display:block; font-weight:400; font-size:7.5pt; color:var(--sub); }
+  .lad { align-items:end; } .lad div { border:.2mm solid var(--ink); }
+  .lad div:nth-of-type(1){ background:#fbfaf7; padding-top:1.5mm; }
+  .lad div:nth-of-type(2){ background:#dfe3ec; padding-top:4mm; }
+  .lad div:nth-of-type(3){ background:#5b6a8c; color:#fff; padding-top:6.5mm; } .lad div:nth-of-type(3) b, .lad div:nth-of-type(3) small { color:#e3e7f0; }
+  .lad div:nth-of-type(4){ background:var(--ink); color:#fff; padding-top:9mm; } .lad div:nth-of-type(4) b, .lad div:nth-of-type(4) small { color:#cfd5e2; }
+  .vision { margin-top:3.5mm; padding:2mm 0 2mm 5mm; } .page:first-of-type h2 { margin:4.5mm 0 2mm; }
 </style>
 </head>
 <body>
@@ -177,7 +189,8 @@ document.getElementById('doc').innerHTML = `
       <div><i>2</i><b>우리 프로그램 성과</b><small>골든벨·전공 대전 등</small></div>
       <div><i>3</i><b>개인의 성과</b><small>학교 밖에서 쌓은 것</small></div>
     </div>
-    <p>남과 순위를 비교하기보다 <span class="hl">내가 올라온 길</span>을 보여 줍니다. 세부 기준은 베타 동안 정합니다.<br><b>늦어도 2027년 3월</b> 등급과 활동 기록을 확인하는 서비스를 시작합니다.</p>
+    <div class="lad"><span class="lt">올라가면<br>열리는 자리 ↗</span><div><b>1층</b>우리 학교 커뮤니티<small>정기 모임</small></div><div><b>2층</b>우리 학교 상위 모임<small>교수님·졸업생 초청 자리</small></div><div><b>3층</b>다른 대학과 교류<small>합동 모임·팀 프로젝트</small></div><div><b>4층</b>전국 교류<small>연합 행사·기업인 초청</small></div></div>
+    <p>남과 순위를 비교하기보다 <span class="hl">내가 올라온 길</span>을 보여 줍니다. 세부 기준은 베타 동안 정합니다.<br><b>올라가기는 매달, 내려가기는 학기 말에만</b> · 확인이 끝난 활동만 실제 등급에 들어갑니다.<br><b>늦어도 2027년 3월</b> 등급과 활동 기록을 확인하는 서비스를 시작합니다.</p>
   </div>
   <div class="vision"><p class="my">전공은 나눠 배워도,<br>사람은 섞여야 한다.</p></div>
 
@@ -191,9 +204,8 @@ document.getElementById('doc').innerHTML = `
 
   <h2>운영<small>ORGANIZERS</small></h2>
   <table>
-    ${TEAM.map(t => `<tr><th>${t===TEAM[0]?'운영':''}</th><td><b>${t[0]}</b> · ${t[1]}</td></tr>`).join('')}
-    <tr><th>소속</th><td>단체 소속 없음 <small>— 학생 두 사람이 직접 준비하는 모임이며, 학교 공식 동아리나 외부 단체가 아닙니다.</small></td></tr>
-    <tr><th>참가비</th><td>무료</td></tr>
+    <tr><th>운영</th><td><b>이정규</b> · 경영학부 3학년 &nbsp;&nbsp; <b>송재혁</b> · 무역학과 4학년</td></tr>
+    <tr><th>소속·비용</th><td>단체 소속 없음 · 참가비 무료 <small>— 학생 두 사람이 직접 준비하며, 학교 공식 동아리나 외부 단체가 아닙니다.</small></td></tr>
   </table>
   ${FT(1)}
 </section>
