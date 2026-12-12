@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>UNIMIX 후원 요청 한 장</title>
+<!-- 후원 방문용 A4 한 장 (홍보팀, 2026-12-06)
+     값의 출처: 산출물/기획/2026-12-02_회의3_후원제안서.md 1절(인원·품목·수량·해 드리는 것·받는 날),
+               산출물/기획/2026-12-05_후원-연락순서.md(답 마감 12-11), 12-03 결정(죽전·무료·이정규 경영학과 3학년).
+     #8 결정에 따라 원본 제안서의 술 관련 문장은 뺐습니다. 연락처는 빈칸으로 두고 손으로 씁니다.
+     인쇄: Chrome에서 Ctrl+P → 용지 A4, 여백 없음, "배경 그래픽" 켬. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Archivo:wdth,wght@112,800&display=swap" rel="stylesheet">
+<style>
+  @page { size:A4; margin:0; }
+  :root { --bg:#f3f2ee; --ink:#1f2a44; --sub:#5f6779; --rule:rgba(31,42,68,.35);
+          --r:#f36546; --b:#4a75ec; --y:#f4c63b; --g:#2ac892; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { background:#d9d7d1; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .page { width:210mm; height:297mm; margin:0 auto; background:var(--bg); color:var(--ink); position:relative; overflow:hidden;
+          padding:12mm 17mm 12mm; font-family:"IBM Plex Sans KR","Malgun Gothic",sans-serif; font-size:10.5pt; line-height:1.55; }
+  @media print { html, body { background:var(--bg); } .page { margin:0; } }
+  .mono { font-family:"IBM Plex Mono",monospace; }
+
+  .top { display:flex; align-items:center; gap:8px; font-size:9pt; letter-spacing:.14em; }
+  .top svg { width:22px; height:22px; }
+  .top .wm { font-family:"Archivo",sans-serif; font-weight:800; font-stretch:112%; font-size:15pt; letter-spacing:.01em; }
+  .top .kn { font-family:"IBM Plex Sans KR",sans-serif; color:var(--sub); letter-spacing:.02em; font-size:9.5pt; }
+  .top .r { font-family:"IBM Plex Sans KR",sans-serif; letter-spacing:.06em; margin-left:auto; border:1.5px solid var(--ink); padding:3px 9px 2px; font-weight:600; }
+
+  h1 { font-family:"Nanum Myeongjo",serif; font-weight:800; font-size:26pt; line-height:1.18; letter-spacing:-.04em; margin-top:6mm; }
+  h1 .l2 { display:block; padding-left:14mm; }
+  h1 .u { background:linear-gradient(transparent 70%, var(--y) 70%, var(--y) 92%, transparent 92%); }
+  .en { font-family:"Instrument Serif",serif; font-style:italic; font-size:13pt; color:var(--sub); margin-top:3mm; }
+
+  .lead { margin-top:5mm; font-size:10.5pt; }
+
+  .sec { margin-top:4.5mm; }
+  .sec .k { font-family:"IBM Plex Sans KR",sans-serif; font-weight:600; font-size:9.5pt; letter-spacing:.02em; color:var(--ink); margin-bottom:1.5mm; }
+  .info { border-top:2px solid var(--ink); }
+  .row { display:grid; grid-template-columns:30mm 1fr; align-items:baseline; border-bottom:1px solid var(--rule); padding:1.5mm 0; }
+  .row .k { font-family:"IBM Plex Mono",monospace; font-size:8.5pt; letter-spacing:.14em; color:var(--sub); margin:0; }
+  .row .v { font-size:11.5pt; font-weight:500; }
+  .row .v small { font-size:9pt; color:var(--sub); font-weight:400; margin-left:6px; }
+  .row.when .v b { font-family:"Nanum Myeongjo",serif; font-weight:800; font-size:22pt; letter-spacing:-.03em; margin-right:8px; }
+
+  table.ask { width:100%; border-collapse:collapse; border-top:2px solid var(--ink); }
+  table.ask th { text-align:left; font-family:"IBM Plex Mono",monospace; font-weight:500; font-size:8.5pt; letter-spacing:.14em; color:var(--sub);
+                 padding:1.2mm 0; border-bottom:1px solid var(--rule); }
+  table.ask td { padding:1.6mm 0; border-bottom:1px solid var(--rule); vertical-align:baseline; font-size:10.5pt; }
+  table.ask td.n { font-weight:600; font-size:11.5pt; width:30mm; }
+  table.ask td.q { width:42mm; font-weight:500; }
+  table.ask td.e { color:var(--sub); }
+  .note { margin-top:2.5mm; font-size:10pt; }
+
+  ol.give { list-style:none; counter-reset:g; border-top:2px solid var(--ink); }
+  ol.give li { counter-increment:g; display:grid; grid-template-columns:10mm 1fr; padding:1.1mm 0; border-bottom:1px solid var(--rule); font-size:10.5pt; }
+  ol.give li::before { content:counter(g, decimal-leading-zero); font-family:"IBM Plex Mono",monospace; font-size:9pt; color:var(--sub); padding-top:1px; }
+
+  .foot { margin-top:6mm; display:grid; grid-template-columns:1fr 62mm; gap:8mm; align-items:end; }
+  .due { border:1.5px solid var(--ink); padding:3mm 4mm; }
+  .due .k { font-family:"IBM Plex Mono",monospace; font-size:8.5pt; letter-spacing:.14em; color:var(--sub); }
+  .due p { font-size:11pt; font-weight:600; margin-top:1mm; }
+  .due small { display:block; font-size:9pt; font-weight:400; color:var(--sub); margin-top:.5mm; }
+  .contact .k { font-family:"IBM Plex Mono",monospace; font-size:8.5pt; letter-spacing:.14em; color:var(--sub); }
+  .contact .who { font-size:11.5pt; font-weight:600; margin:1mm 0 2mm; }
+  .contact .who small { font-weight:400; color:var(--sub); font-size:9.5pt; margin-left:4px; }
+  .line { display:grid; grid-template-columns:13mm 1fr; align-items:end; height:7mm; font-size:9pt; color:var(--sub); }
+  .line span:last-child { border-bottom:1px solid var(--ink); height:100%; }
+  .sig { margin-top:3mm; display:flex; justify-content:space-between; font-size:8.5pt; color:var(--sub); }
+  .sig .it { font-family:"Instrument Serif",serif; font-style:italic; font-size:11pt; color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="top mono">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="33" r="25" fill="#f36546" fill-opacity=".85"/><circle cx="67" cy="50" r="25" fill="#4a75ec" fill-opacity=".8"/><circle cx="33" cy="50" r="25" fill="#f4c63b" fill-opacity=".8"/><circle cx="50" cy="67" r="25" fill="#2ac892" fill-opacity=".8"/></svg>
+    <span class="wm">UNIMIX</span><span class="kn">유니믹스 · 전공을 섞는 대학생 네트워크</span>
+    <span class="r">물품 후원 제안</span>
+  </div>
+
+  <h1>전공과 국적을 섞는 자리에,<span class="l2">브랜드를 <span class="u">함께</span> 두어 주세요</span></h1>
+  <p class="en">In-kind sponsorship for a cross-major, cross-border student night.</p>
+
+  <p class="lead">대학생이 전공·학년·국적과 상관없이 만나는 무료 모임입니다. 이름표에 GIVE(줄 수 있는 것)와 GET(얻고 싶은 것)을 적고 90분 동안 섞이며, 마음 맞는 사람끼리 스터디·프로젝트 모임을 만듭니다. 술 없는 자리이고, 첫 모임 뒤 1월 2회, 3월 정식 서비스로 이어집니다.</p>
+
+  <div class="sec">
+    <div class="info">
+      <div class="row when"><span class="k">WHEN</span><span class="v"><b>12.30</b>수요일 18:30 ~ 20:00</span></div>
+      <div class="row"><span class="k">WHERE</span><span class="v">단국대 죽전캠퍼스 안<small>건물·호실은 12월 26일 안내</small></span></div>
+      <div class="row"><span class="k">PEOPLE</span><span class="v">100명 이상 · 140석 기준<small>한국 학생과 외국인 유학생</small></span></div>
+      <div class="row"><span class="k">NEXT</span><span class="v">1월 2회 · 3월 정식 서비스(학교 간 교류)</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="k">부탁드리는 것 — 물품으로, 하나만 골라 주셔도 됩니다</div>
+    <table class="ask">
+      <tr><th>KIND</th><th>QTY</th><th>EXAMPLE</th></tr>
+      <tr><td class="n">음료·간식</td><td class="q">140개 안팎</td><td class="e">캔·병 음료, 개별 포장 간식</td></tr>
+      <tr><td class="n">참가자 선물</td><td class="q">참가자 수만큼</td><td class="e">샘플, 체험 쿠폰, 굿즈</td></tr>
+      <tr><td class="n">경품</td><td class="q">몇 개</td><td class="e">새로 만든 모임에 드릴 상품</td></tr>
+    </table>
+    <p class="note">수량이 적어도 괜찮습니다. 택배로 보내 주시면 받을 주소를 따로 알려 드립니다(12월 28일(월)까지 도착). 현금 후원과 광고 계약은 받지 않습니다.</p>
+  </div>
+
+  <div class="sec">
+    <div class="k">후원해 주시면 해 드리는 것</div>
+    <ol class="give">
+      <li>당일 오프닝 때 브랜드 이름을 말하고 감사 인사를 드립니다.</li>
+      <li>물품을 두는 테이블에 브랜드 이름을 적은 안내판을 둡니다.</li>
+      <li>쿠폰·안내지를 주시면 참가자에게 직접 나눠 드립니다.</li>
+      <li>UNIMIX 인스타그램이 열리면 감사 게시물에 브랜드 계정을 태그합니다.</li>
+      <li>12월 20일 전에 정해지면, 시험 끝 모집 글(12-21)에 브랜드 이름을 넣습니다.</li>
+      <li>모임이 끝난 뒤 결과 한 장(참가 인원·전공 분포·유학생 비율·사진)을 보내 드립니다. 개인정보는 넣지 않습니다.</li>
+    </ol>
+  </div>
+
+  <div class="foot">
+    <div>
+      <div class="due">
+        <span class="k">REPLY BY</span>
+        <p>12월 22일(화)까지 가능 여부만 알려 주세요.<small>어려우시면 답 주지 않으셔도 괜찮습니다.</small></p>
+      </div>
+      <div class="sig"><span>만든 사람 송재혁 · 무역학과 4학년 / 이정규 · 경영학과 3학년</span></div>
+    </div>
+    <div class="contact">
+      <span class="k">CONTACT</span>
+      <div class="who">송재혁 · 이정규<small>공동 운영</small></div>
+      <div class="line"><span>메일</span><span>unimix.meetup@gmail.com</span></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

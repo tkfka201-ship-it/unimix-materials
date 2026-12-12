@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNIMIX — 전공을 섞는 대학생 네트워크 · 첫 모임 12-30(수)</title>
+<meta name="description" content="다른 전공 학생과 외국인 유학생이 만나 스터디·프로젝트·언어 교환 모임을 직접 만드는 대학생 네트워크 UNIMIX. 첫 모임 2026-12-30(수) 18:30, 단국대학교 죽전캠퍼스, 무료.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Nanum+Myeongjo:wght@800&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Archivo:wdth,wght@112,800&display=swap" rel="stylesheet">
+<style>
+  /* UNIMIX 소개 페이지 — 포스터 B2 톤: 미색 바탕 · 남색 글자 · Black Han Sans 제목 · 4색은 작은 표시에만 */
+  :root { --bg:#f3f2ee; --paper:#fbfaf7; --ink:#1f2a44; --sub:#5f6779; --faint:#9aa0ad; --rule:#cfd1d6;
+          --r:#f36546; --b:#4a75ec; --y:#f4c63b; --g:#2ac892; --max:1120px; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; scroll-padding-top:64px; }
+  body { background:var(--bg); color:var(--ink); font-family:"IBM Plex Sans KR","Malgun Gothic",sans-serif; font-size:16px; line-height:1.7; -webkit-font-smoothing:antialiased; word-break:keep-all; }
+  img, video { display:block; max-width:100%; }
+  a { color:inherit; }
+  .bh { font-family:"Black Han Sans",sans-serif; font-weight:400; letter-spacing:-.01em; }
+  .my { font-family:"Nanum Myeongjo",serif; font-weight:800; letter-spacing:-.04em; }
+  .mono { font-family:"IBM Plex Mono",monospace; }
+  .it { font-family:"Instrument Serif",serif; font-style:italic; }
+  .wrap { max-width:var(--max); margin:0 auto; padding:0 24px; }
+
+  /* 위 고정 메뉴 */
+  .nav { position:sticky; top:0; z-index:10; background:rgba(243,242,238,.97); border-bottom:1px solid var(--ink); }
+  .nav .wrap { display:flex; align-items:center; gap:22px; height:56px; }
+  .brand { display:flex; align-items:center; gap:8px; text-decoration:none; flex:none; }
+  .brand svg { width:22px; height:22px; }
+  .brand b { font-family:"Archivo",sans-serif; font-weight:800; font-stretch:112%; font-size:17px; letter-spacing:.01em; }
+  .tabs { display:flex; gap:18px; overflow-x:auto; scrollbar-width:none; margin-left:auto; }
+  .tabs::-webkit-scrollbar { display:none; }
+  .tabs a { font-size:14px; text-decoration:none; color:var(--sub); white-space:nowrap; padding:4px 0; border-bottom:2px solid transparent; }
+  .tabs a:hover, .tabs a.on { color:var(--ink); border-bottom-color:var(--ink); }
+  .nav .cta { flex:none; font-size:14px; font-weight:600; text-decoration:none; background:var(--ink); color:#fff; padding:6px 14px; }
+
+  /* 첫 화면 — 30초 소개 */
+  .hero { padding:52px 0 48px; border-bottom:1px solid var(--ink); }
+  .hero .grid { display:grid; grid-template-columns:1fr 300px; gap:56px; align-items:start; }
+  .kicker { font-size:14px; font-weight:500; color:var(--sub); }
+  .hero h1 { font-size:clamp(46px, 7vw, 84px); line-height:1.04; margin-top:14px; }
+  .hero .en { font-family:"Instrument Serif",serif; font-style:italic; font-size:clamp(22px, 2.6vw, 30px); line-height:1.2; margin-top:12px; }
+  .hero .def { font-size:19px; line-height:1.6; margin-top:22px; max-width:640px; }
+  .hero .def b { font-weight:600; }
+
+  .facts { display:grid; grid-template-columns:repeat(4, auto); justify-content:start; gap:0 36px; margin-top:30px; border-top:3px solid var(--ink); padding-top:16px; }
+  .facts .k { display:block; font-size:12px; color:var(--sub); }
+  .facts b { display:block; font-weight:600; font-size:17px; line-height:1.45; margin-top:2px; }
+  .facts small { display:block; font-size:14px; color:var(--sub); font-weight:400; }
+  .bigdate { display:flex; align-items:flex-end; gap:12px; }
+  .bigdate .d { font-family:"Nanum Myeongjo",serif; font-weight:800; font-size:52px; line-height:.86; letter-spacing:-.05em; }
+  .bigdate .t { font-weight:600; font-size:17px; line-height:1.25; }
+  .bigdate .t small { font-size:13px; }
+
+  .flow { list-style:none; margin-top:26px; border-top:1px solid var(--ink); }
+  .flow li { display:grid; grid-template-columns:120px 1fr; gap:14px; padding:10px 0; border-bottom:1px solid var(--rule); font-size:16px; }
+  .flow .tm { font-family:"IBM Plex Mono",monospace; font-size:14px; font-weight:500; display:flex; align-items:center; gap:8px; padding-top:1px; }
+  .flow .tm i { width:9px; height:9px; display:block; flex:none; }
+  .flow b { font-weight:600; }
+
+  .by { margin-top:22px; display:grid; grid-template-columns:120px 1fr; gap:6px 14px; font-size:15px; }
+  .by .k { font-size:13px; color:var(--sub); padding-top:1px; }
+  .by b { font-weight:600; }
+
+  .apply { display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px; margin-top:28px; }
+  .btn { display:inline-block; background:var(--ink); color:#fff; text-decoration:none; font-weight:600; font-size:16px; padding:12px 22px; }
+  .btn:hover { background:#2c3a5c; }
+  .apply span { font-size:14px; color:var(--sub); }
+  .asknote { margin-top:22px; font-size:14px; color:var(--sub); border-left:3px solid var(--ink); padding:2px 0 2px 12px; max-width:640px; }
+  .asknote b { color:var(--ink); font-weight:600; }
+
+  .hero figure img { border:1px solid var(--rule); }
+  .hero figure figcaption { font-size:13px; color:var(--sub); margin-top:8px; }
+
+  /* 섹션 공통 */
+  section.s { padding:64px 0; border-bottom:1px solid var(--ink); }
+  .sh { display:grid; grid-template-columns:200px 1fr; gap:24px; align-items:baseline; margin-bottom:28px; }
+  .sh .no { font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.14em; color:var(--sub); }
+  .sh h2 { font-family:"Black Han Sans",sans-serif; font-weight:400; font-size:clamp(30px, 4vw, 44px); line-height:1.15; }
+  .body { margin-left:224px; }
+  .body p + p { margin-top:10px; }
+  .src { font-size:13px; color:var(--sub); margin-top:10px; }
+  h3 { font-size:19px; font-weight:600; margin:36px 0 12px; }
+  h3:first-child { margin-top:0; }
+
+  .vision { font-family:"Black Han Sans",sans-serif; font-weight:400; font-size:clamp(26px, 3.4vw, 38px); line-height:1.3; border-left:5px solid var(--ink); padding:4px 0 4px 20px; margin:0 0 26px; }
+
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px 10px 0; border-bottom:1px solid var(--rule); }
+  td.d { font-weight:500; font-size:15px; white-space:nowrap; width:150px; }
+  tr.key td { font-weight:600; }
+  tr.key td.d::before { content:""; display:inline-block; width:8px; height:8px; background:var(--r); margin-right:8px; vertical-align:1px; }
+
+  .cols2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .cols3 { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .card { background:var(--paper); border:1px solid var(--rule); padding:18px 20px; }
+  .card .tm { font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--sub); display:flex; align-items:center; gap:8px; }
+  .card .tm i { width:9px; height:9px; display:block; }
+  .card b { display:block; font-family:"Black Han Sans",sans-serif; font-weight:400; font-size:24px; line-height:1.2; margin:8px 0 6px; }
+  .card p { font-size:15px; }
+  .zones { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+  .zones span { border:1px solid var(--ink); padding:0 10px; font-size:13px; }
+  ul.plain { list-style:none; }
+  ul.plain li { padding:9px 0 9px 18px; border-bottom:1px solid var(--rule); position:relative; }
+  ul.plain li::before { content:""; position:absolute; left:0; top:20px; width:9px; height:1.5px; background:var(--ink); }
+
+  figure { margin:0; }
+  figure img, figure video { width:100%; height:auto; border:1px solid var(--rule); background:var(--paper); }
+  figcaption { font-size:13px; color:var(--sub); margin-top:8px; line-height:1.5; }
+  figcaption .spec { display:block; font-size:12px; color:var(--faint); margin-top:2px; }
+  .r-a3 img { aspect-ratio:297/420; } .r-ig img { aspect-ratio:4/5; } .r-916 video { aspect-ratio:9/16; }
+  .r-tag img { aspect-ratio:100/70; } .r-card img { aspect-ratio:90/55; } .r-169 img { aspect-ratio:16/9; }
+  .made { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+  .tagcard { display:grid; grid-template-columns:1.4286fr 1.6364fr; gap:24px; align-items:start; }
+  .gglist { margin-top:14px; display:flex; flex-wrap:wrap; gap:6px 28px; font-size:15px; }
+  .gg { display:inline-flex; align-items:center; gap:6px; font-family:"IBM Plex Mono",monospace; font-weight:600; letter-spacing:.08em; font-size:14px; }
+  .gg i { width:10px; height:10px; display:block; }
+
+  footer { padding:36px 0 60px; font-size:13px; color:var(--sub); }
+  footer .wrap { display:flex; justify-content:space-between; align-items:baseline; gap:12px 24px; flex-wrap:wrap; }
+  footer a { color:var(--sub); }
+
+  /* 크게 보기 */
+  figure.zoom img { cursor:zoom-in; }
+  dialog.lb { border:0; padding:0; margin:0; width:100vw; height:100dvh; max-width:none; max-height:none; background:transparent; color:#fff; overflow:hidden; }
+  dialog.lb::backdrop { background:rgba(14,18,30,.94); }
+  .lb-stage { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:56px 64px 20px; gap:12px; }
+  .lb-stage img { max-width:100%; max-height:calc(100dvh - 150px); width:auto; height:auto; object-fit:contain; background:var(--paper); }
+  .lb-cap { max-width:880px; text-align:center; font-size:14px; line-height:1.55; color:#e6e8ee; }
+  .lb-cap .spec { display:block; font-family:"IBM Plex Mono",monospace; font-size:12px; color:#aab0bd; margin-top:3px; }
+  .lb-cap .n { font-family:"IBM Plex Mono",monospace; font-size:12px; color:#aab0bd; margin-left:8px; }
+  .lb button { position:absolute; background:none; border:1px solid rgba(255,255,255,.4); color:#fff; width:44px; height:44px; font-size:22px; line-height:1; cursor:pointer; font-family:"IBM Plex Sans KR",sans-serif; }
+  .lb button:hover { background:rgba(255,255,255,.12); }
+  .lb .x { top:12px; right:12px; }
+  .lb .pv { left:12px; top:50%; transform:translateY(-50%); }
+  .lb .nx { right:12px; top:50%; transform:translateY(-50%); }
+  .lb[data-single] .pv, .lb[data-single] .nx { display:none; }
+
+  @media (max-width: 860px) {
+    .hero .grid { grid-template-columns:1fr; gap:0; }
+    .hero .side { display:none; }
+    .facts { grid-template-columns:1fr 1fr; gap:16px 24px; }
+    .sh { grid-template-columns:1fr; gap:6px; }
+    .body { margin-left:0; }
+    .cols2, .cols3, .made, .tagcard { grid-template-columns:1fr; }
+    .cols3.keep { grid-template-columns:repeat(3,1fr); gap:10px; }
+    .cols3.keep figcaption { font-size:12px; }
+    .made .vid { max-width:300px; }
+    .tabs { gap:14px; }
+    .nav .wrap { gap:14px; }
+  }
+  @media (max-width: 480px) {
+    .wrap { padding:0 18px; }
+    .tabs { display:none; }
+    .nav .cta { margin-left:auto; }
+    .hero { padding:30px 0 40px; }
+    .hero .def { font-size:17px; }
+    .facts .date { grid-column:1 / -1; }
+    .flow li, .by { grid-template-columns:96px 1fr; gap:10px; }
+    .flow li { font-size:15px; }
+    .flow .tm { font-size:13px; }
+    .btn { width:100%; text-align:center; }
+    section.s { padding:48px 0; }
+    .brand b { display:inline; }
+    td.d { width:auto; font-size:13px; }
+    th, td { padding-right:8px; font-size:14px; }
+    .lb-stage { padding:56px 10px 16px; }
+    .lb .pv, .lb .nx { top:auto; bottom:10px; transform:none; }
+    .lb-stage img { max-height:calc(100dvh - 190px); }
+  }
+  @media print {
+    @page { size:A4; margin:12mm; }
+    body { background:#fff; font-size:12px; }
+    .nav { position:static; } .tabs, .nav .cta { display:none; }
+    section.s { padding:28px 0; }
+    figure, .card, tr { break-inside:avoid; }
+    .body { margin-left:0; } .sh { grid-template-columns:1fr; }
+    video { display:none; } .print-only { display:block !important; }
+    dialog.lb { display:none !important; }
+  }
+  .print-only { display:none; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="UNIMIX 처음으로"><svg viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="33" r="25" fill="#f36546" fill-opacity=".85"/><circle cx="67" cy="50" r="25" fill="#4a75ec" fill-opacity=".8"/>
+      <circle cx="33" cy="50" r="25" fill="#f4c63b" fill-opacity=".8"/><circle cx="50" cy="67" r="25" fill="#2ac892" fill-opacity=".8"/></svg><b>UNIMIX</b></a>
+    <nav class="tabs">
+      <a href="#why">왜 하나</a><a href="#day">당일 모습</a><a href="#made">만든 것</a><a href="#schedule">일정</a><a href="#team">운영</a>
+    </nav>
+    <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSd8WgYSBXaaplnbtxhmHF4RMC307EVzj63r7DrVt1T85HT-uQ/viewform" target="_blank" rel="noopener">참가 신청</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 30초 소개 -->
+  <div class="hero">
+    <div class="wrap grid">
+      <div>
+        <p class="kicker">UNIMIX · 전공을 섞는 대학생 네트워크</p>
+        <h1 class="bh">다른 전공은<br>어디서 만나지?</h1>
+        <p class="en">Where do you meet other majors?</p>
+        <p class="def"><b>UNIMIX</b>는 다른 전공 학생과 외국인 유학생이 만나, 스터디·프로젝트·언어 교환 같은 모임을 직접 만들도록 돕는 학생 네트워크입니다. 그 첫 모임을 엽니다.</p>
+
+        <div class="facts">
+          <div class="date"><span class="k">일시</span>
+            <div class="bigdate"><span class="d">12.30</span><span class="t">수 18:30~20:00<small>18:00 입장 · 2026년</small></span></div></div>
+          <div><span class="k">장소</span><b>단국대학교<br>죽전캠퍼스</b><small>건물·호실은 신청자에게 안내</small></div>
+          <div><span class="k">대상</span><b>대학생 누구나<br>100명 이상</b><small>유학생·다른 학교 환영</small></div>
+          <div><span class="k">참가비</span><b>무료</b><small>술 없는 자리</small></div>
+        </div>
+
+        <ol class="flow">
+          <li><span class="tm"><i style="background:var(--r)"></i>18:30</span><span><b>테이블 대화</b> — 8명 테이블에서 질문 카드로 첫 대화</span></li>
+          <li><span class="tm"><i style="background:var(--b)"></i>19:10</span><span><b>자유 교류</b> — 이름표의 GIVE·GET을 보고 목적별 구역에서 만남</span></li>
+          <li><span class="tm"><i style="background:var(--g)"></i>19:50</span><span><b>모임 등록</b> — 그 자리에서 생긴 모임을 QR로 등록</span></li>
+        </ol>
+
+        <div class="by">
+          <span class="k">만든 사람</span><span><b>송재혁</b> 무역학과 4학년<br><b>이정규</b> 경영학과 3학년<br><span style="color:var(--sub);font-size:14px">학교 동아리나 외부 단체가 아닌, 학생 두 사람이 직접 준비하는 모임입니다.</span></span>
+          <span class="k">그다음</span><span>첫 모임은 시작판입니다. 1월 두 번째 모임을 거쳐 <b>3월에 학교 간 교류 서비스</b>로 이어집니다.</span>
+        </div>
+
+        <div class="apply">
+          <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd8WgYSBXaaplnbtxhmHF4RMC307EVzj63r7DrVt1T85HT-uQ/viewform" target="_blank" rel="noopener">참가 신청 (구글 폼)</a>
+          <span>사전 참가 신청 12-24(목)까지 · 그 뒤에는 현장 참가 신청</span>
+        </div>
+
+        <p class="asknote"><b>교수님께</b> — 첫 모임 날 강의실 사용과 수업·학과 공지 한 번을 여쭙고자 합니다. 자세한 내용은 찾아뵙고 말씀드리겠습니다.</p>
+      </div>
+
+      <figure class="side zoom r-a3"><img src="./assets/poster-b2.jpg" data-full="./assets/full/poster-b2.jpg" alt="UNIMIX 모집 포스터: 다른 전공은 어디서 만나지? 12.30 수 18:30" width="840" height="1188"><figcaption>모집 포스터 (A3)</figcaption></figure>
+    </div>
+  </div>
+
+  <!-- 왜 하나 -->
+  <section class="s" id="why"><div class="wrap">
+    <div class="sh"><span class="no">01 · WHY</span><h2>왜 하나</h2></div>
+    <div class="body">
+      <p class="vision">전공은 나눠 배워도,<br>사람은 섞여야 한다.</p>
+      <p>학과·동아리 활동은 아는 사람 중심이라, 다른 전공 학생을 만날 통로가 거의 없습니다. 무역학과 학생이 AI 창업에 관심이 있어도 디자인·컴퓨터공학 학생을 만날 방법이 마땅치 않습니다.</p>
+      <h3>운영 원칙</h3>
+      <ul class="plain">
+        <li>팀은 운영진이 짜 주지 않습니다. 참가자가 모임을 직접 만들고, 운영진은 그 모임이 이어지도록 단톡방 만들기와 다음 장소 찾기를 돕습니다.</li>
+        <li>처음은 정해진 자리로 어색함을 풀고, 그다음 자유 교류로 넘어갑니다.</li>
+        <li>만남의 열쇠는 이름표의 두 칸 — 줄 수 있는 것(GIVE)과 얻고 싶은 것(GET)입니다.</li>
+        <li>학교 한 곳에서 시작해 학교 간 교류로 넓히고, 외국인 유학생도 처음부터 함께합니다.</li>
+      </ul>
+    </div>
+  </div></section>
+
+  <!-- 당일 모습 -->
+  <section class="s" id="day"><div class="wrap">
+    <div class="sh"><span class="no">02 · THE DAY</span><h2>당일 모습</h2></div>
+    <div class="body">
+      <p style="margin-bottom:18px">12월 30일(수) 18:00 입장, 18:30부터 20:00까지 90분입니다.</p>
+      <div class="cols3">
+        <div class="card"><span class="tm"><i style="background:var(--r)"></i>18:30 – 19:10</span><b>테이블 대화</b><p>관심사별 8명 테이블에서 질문 카드로 대화를 시작합니다. 처음 10분은 모임 소개와 참가 규칙·개인정보 안내입니다.</p></div>
+        <div class="card"><span class="tm"><i style="background:var(--b)"></i>19:10 – 19:50</span><b>자유 교류</b><p>자리를 풀고 이름표의 GIVE·GET을 보며 맞는 사람을 찾아갑니다. 목적별 구역으로 나뉘고, 혼자 있는 학생은 운영진이 먼저 다른 무리에 이어 줍니다.</p>
+          <div class="zones"><span>창업</span><span>취업</span><span>스터디</span><span>언어 교환</span><span>정보 공유</span></div></div>
+        <div class="card"><span class="tm"><i style="background:var(--g)"></i>19:50 – 20:00</span><b>모임 등록</b><p>그 자리에서 생긴 스터디·프로젝트·언어 교환 모임을 QR로 등록합니다. 운영진이 단톡방 만들기와 다음 장소 찾기를 돕습니다.</p></div>
+      </div>
+      <h3>안전 규칙</h3>
+      <ul class="plain">
+        <li>술 없는 자리입니다. 병 음료와 개별 포장 과자만 둡니다.</li>
+        <li>괴롭힘과 이성적 접근을 금지하고, 운영진이 신고를 받아 바로 대응합니다.</li>
+        <li>개인정보는 동의를 받아 수집하고, 모임 운영에만 쓰며 마지막 참석일부터 1년(참석하지 않았으면 신청일부터 1년), 처음 신청일부터 최대 3년 보관합니다.</li>
+        <li>끝난 뒤 책상은 시작 전에 찍은 사진대로 되돌리고, 쓰레기는 분리해 정리합니다.</li>
+      </ul>
+      <h3>강의실 배치 예시</h3>
+      <div class="cols2">
+        <figure class="zoom r-169"><img src="./assets/venue-eye.jpg" data-full="./assets/full/venue-eye.jpg" alt="책상 이동형 강의실에 8명 테이블을 놓은 3D 모습, 입구 눈높이" width="1200" height="675"><figcaption>입구에서 본 모습 — 책상 4개를 붙인 8명 테이블<span class="spec">3D 미리보기 · 테이블 16개</span></figcaption></figure>
+        <figure class="zoom r-169"><img src="./assets/venue-top.jpg" data-full="./assets/full/venue-top.jpg" alt="같은 강의실을 위에서 본 배치도" width="1200" height="675"><figcaption>위에서 본 배치 — 일반적인 책상 이동형 강의실로 그린 예시입니다<span class="spec">3D 미리보기 · 테이블 16개</span></figcaption></figure>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- 만든 것 -->
+  <section class="s" id="made"><div class="wrap">
+    <div class="sh"><span class="no">03 · MADE</span><h2>지금까지 만든 것</h2></div>
+    <div class="body">
+      <div class="made">
+        <figure class="zoom r-a3"><img src="./assets/poster-b2.jpg" data-full="./assets/full/poster-b2.jpg" alt="모집 포스터: 세로로 크게 세운 MIX 글자와 다른 전공은 어디서 만나지?" width="840" height="1188"><figcaption>모집 포스터 — 교내 게시용<span class="spec">A3 297×420mm</span></figcaption></figure>
+        <figure class="vid r-916"><video src="./assets/promo.mp4" poster="./assets/promo-poster.jpg" controls muted playsinline preload="metadata"></video><img class="print-only" src="./assets/promo-poster.jpg" alt="홍보 영상 마지막 장면" width="540" height="960">
+          <figcaption>홍보 영상 30초 · 소리 없음<span class="spec">세로 영상 1080×1920</span></figcaption></figure>
+      </div>
+
+      <h3>인스타그램 첫 게시물 3장</h3>
+      <div class="cols3 keep">
+        <figure class="zoom r-ig"><img src="./assets/ig-1.jpg" data-full="./assets/full/ig-1.jpg" alt="인스타 게시물 1: 다른 전공은 어디서 만나지? 손글씨 이름표와 12.30 날짜" width="720" height="900"><figcaption>1 · 소개</figcaption></figure>
+        <figure class="zoom r-ig"><img src="./assets/ig-2.jpg" data-full="./assets/full/ig-2.jpg" alt="인스타 게시물 2: 예시 이름표 네 장으로 GIVE와 GET 짝 보여 주기" width="720" height="900"><figcaption>2 · 이름표 쓰는 법</figcaption></figure>
+        <figure class="zoom r-ig"><img src="./assets/ig-3.jpg" data-full="./assets/full/ig-3.jpg" alt="인스타 게시물 3: 비전 문장과 운영진 두 사람 이름표" width="720" height="900"><figcaption>3 · 만든 사람</figcaption></figure>
+      </div>
+
+      <h3>이름표와 질문 카드</h3>
+      <div class="tagcard">
+        <figure class="zoom r-tag"><img src="./assets/name-tag.jpg" data-full="./assets/full/name-tag.jpg" alt="이름표: 이름·전공, GIVE 영어 회화, GET 앱 만들 개발자를 손글씨로 쓴 예시" width="900" height="630"><figcaption>이름표 — 참가 신청 폼 답(닉네임·GIVE 한 줄·GET 한 줄)으로 미리 인쇄해 목걸이 케이스에 넣습니다. 현장 참가 신청자만 펜으로 씁니다.<span class="spec">100×70mm</span></figcaption></figure>
+        <figure class="zoom r-card"><img src="./assets/question-card.jpg" data-full="./assets/full/question-card.jpg" alt="질문 카드: 이름표의 GIVE 하나를 골라 조금 더 알려 주세요, 영어 번역 포함" width="900" height="550"><figcaption>질문 카드 — 테이블마다 한 벌, 질문 20개(한국어·영어)<span class="spec">90×55mm</span></figcaption></figure>
+      </div>
+      <div class="gglist"><span><span class="gg"><i style="background:var(--b)"></i>GIVE</span> 줄 수 있는 것 · I can offer</span><span><span class="gg"><i style="background:var(--r)"></i>GET</span> 얻고 싶은 것 · I&#39;m looking for</span></div>
+      <p class="src">예: GIVE 기획 / GET 개발자인 학생과 GIVE 개발 / GET 기획자인 학생이 이름표를 보고 서로를 찾습니다. 영어를 줄 수 있는 유학생과 영어를 배우고 싶은 한국 학생도 마찬가지입니다.</p>
+    </div>
+  </div></section>
+
+  <!-- 일정 -->
+  <section class="s" id="schedule"><div class="wrap">
+    <div class="sh"><span class="no">04 · SCHEDULE</span><h2>일정</h2></div>
+    <div class="body">
+      <table>
+        <tbody>
+          <tr><td class="d">12-24(목)</td><td>사전 참가 신청 마감 — 그 뒤에는 현장 참가 신청</td></tr>
+          <tr><td class="d">12-26(토)</td><td>신청자에게 건물·호실 안내</td></tr>
+          <tr class="key"><td class="d">12-30(수)</td><td>첫 모임 — 18:00 입장, 18:30~20:00, 단국대학교 죽전캠퍼스</td></tr>
+          <tr><td class="d">2027년 1월</td><td>두 번째 모임</td></tr>
+          <tr><td class="d">2027년 3월</td><td>학교 간 교류 서비스 시작, 서비스 이름은 첫 참가자 투표로 정합니다</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div></section>
+
+  <!-- 운영 -->
+  <section class="s" id="team"><div class="wrap">
+    <div class="sh"><span class="no">05 · TEAM</span><h2>운영</h2></div>
+    <div class="body">
+      <table>
+        <tbody>
+          <tr><td style="width:120px;color:var(--sub)">운영</td><td><b>송재혁</b> · 무역학과 4학년<br><b>이정규</b> · 경영학과 3학년</td></tr>
+          <tr><td style="color:var(--sub)">소속</td><td>단체 소속 없음 — 학생 두 사람이 직접 준비하는 모임입니다. 학교 공식 동아리나 외부 단체가 아닙니다.</td></tr>
+          <tr><td style="color:var(--sub)">비용</td><td>학교에 비용을 요청하지 않습니다. 인쇄·물품은 운영진이 부담하고, 음료·다과는 학교 앞 가게와 기업의 물품 후원을 찾고 있습니다.</td></tr>
+          <tr><td style="color:var(--sub)">만드는 방식</td><td>포스터·영상·이름표 같은 자료는 AI 도구로 만들고, 내용과 날짜는 두 사람이 확인해 정합니다.</td></tr>
+        </tbody>
+      </table>
+      <div class="apply">
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd8WgYSBXaaplnbtxhmHF4RMC307EVzj63r7DrVt1T85HT-uQ/viewform" target="_blank" rel="noopener">참가 신청 (구글 폼)</a>
+        <span>사전 참가 신청 12-24(목)까지</span>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><span>UNIMIX · 전공을 섞는 대학생 네트워크 · <span class="it" style="font-size:15px;color:var(--ink)">Mix majors. Meet people.</span></span><a href="/docs/professor.html">소개 자료 A4 판 보기</a></div></footer>
+
+<dialog class="lb" id="lb" aria-label="그림 크게 보기">
+  <div class="lb-stage"><img alt=""><p class="lb-cap"></p></div>
+  <button class="x" type="button" aria-label="닫기">×</button>
+  <button class="pv" type="button" aria-label="이전 그림">‹</button>
+  <button class="nx" type="button" aria-label="다음 그림">›</button>
+</dialog>
+
+<script>
+  // 지금 보는 섹션의 메뉴에 표시
+  const links = [...document.querySelectorAll('.tabs a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin:'-40% 0px -55% 0px' });
+  document.querySelectorAll('section.s').forEach(s => io.observe(s));
+
+  // 그림 크게 보기 — 같은 묶음 안에서 넘김. 바깥·X·Esc로 닫음
+  const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.lb-cap');
+  let group = [], idx = 0;
+  function show(i) {
+    idx = (i + group.length) % group.length;
+    const f = group[idx], im = f.querySelector('img');
+    lbImg.src = im.dataset.full; lbImg.alt = im.alt;
+    lbCap.innerHTML = f.querySelector('figcaption').innerHTML + (group.length > 1 ? '<span class="n">' + (idx + 1) + ' / ' + group.length + '</span>' : '');
+  }
+  document.querySelectorAll('figure.zoom').forEach(f => {
+    const im = f.querySelector('img');
+    im.tabIndex = 0; im.setAttribute('role', 'button');
+    const open = () => {
+      const box = f.closest('.cols2, .cols3, .tagcard');
+      group = box ? [...box.querySelectorAll('figure.zoom')] : [f];
+      lb.toggleAttribute('data-single', group.length < 2);
+      show(group.indexOf(f)); lb.showModal();
+    };
+    im.addEventListener('click', open);
+    im.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+  lb.querySelector('.x').onclick = () => lb.close();
+  lb.querySelector('.pv').onclick = () => show(idx - 1);
+  lb.querySelector('.nx').onclick = () => show(idx + 1);
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-stage')) lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+  let tx = null, ty = 0;
+  lb.addEventListener('touchstart', e => { if (e.touches.length === 1) { tx = e.touches[0].clientX; ty = e.touches[0].clientY; } else tx = null; }, { passive:true });
+  lb.addEventListener('touchend', e => {
+    if (tx === null || e.changedTouches.length !== 1 || (window.visualViewport && visualViewport.scale > 1.05)) { tx = null; return; }
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5 && group.length > 1) show(idx + (dx < 0 ? 1 : -1));
+  }, { passive:true });
+</script>
+</body>
+</html>

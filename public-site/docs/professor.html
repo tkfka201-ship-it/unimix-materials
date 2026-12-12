@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>UNIMIX 소개 자료 — 교수님께</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Nanum+Myeongjo:wght@700;800&family=Nanum+Pen+Script&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Archivo:wdth,wght@112,800;125,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  /* 교수님께 보여 드릴 소개 자료. A4 세로 3장. 포스터 C 체계(미색·남색·4색 소량·명조 제목) */
+  :root { --bg:#f3f2ee; --paper:#fdfcf9; --ink:#1f2a44; --sub:#5f6779; --faint:#9aa0ad; --pen:#1d2340;
+          --r:#f36546; --b:#4a75ec; --y:#f4c63b; --g:#2ac892; }
+  @page { size:A4 portrait; margin:0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { background:#dcdad4; }
+  body { font-family:"IBM Plex Sans KR","Malgun Gothic",sans-serif; color:var(--ink); font-size:10pt; line-height:1.7;
+         -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .my { font-family:"Nanum Myeongjo",serif; font-weight:800; letter-spacing:-.03em; }
+  .mono { font-family:"IBM Plex Mono",monospace; }
+  .it { font-family:"Instrument Serif",serif; font-style:italic; }
+  .wm { font-family:"Archivo",sans-serif; font-weight:800; font-stretch:112%; letter-spacing:.01em; }
+
+  .page { width:210mm; height:297mm; margin:8mm auto; background:var(--bg); position:relative; overflow:hidden;
+          padding:18mm 20mm 16mm; break-after:page; page-break-after:always; }
+  .page:last-child { break-after:auto; page-break-after:auto; }
+  .hd { display:flex; align-items:center; gap:2.2mm; padding-bottom:3mm; border-bottom:.5mm solid var(--ink); }
+  .hd svg { width:6mm; height:6mm; }
+  .hd .wm { font-size:12pt; }
+  .hd .r { margin-left:auto; font-family:"IBM Plex Mono",monospace; font-size:7pt; letter-spacing:.14em; color:var(--sub); }
+  .ft { position:absolute; left:20mm; right:20mm; bottom:10mm; display:flex; justify-content:space-between;
+        font-size:7.5pt; color:var(--faint); border-top:.2mm solid #cfd1d6; padding-top:2mm; }
+
+  .no { font-family:"IBM Plex Mono",monospace; font-size:8pt; letter-spacing:.16em; color:var(--sub); margin-top:9mm; }
+  h1 { font-size:27pt; line-height:1.25; margin-top:2mm; }
+  h2 { font-family:"Nanum Myeongjo",serif; font-weight:800; font-size:14pt; letter-spacing:-.02em; margin:9mm 0 3mm; display:flex; align-items:baseline; gap:3mm; }
+  h2 small { font-family:"IBM Plex Mono",monospace; font-weight:500; font-size:7pt; letter-spacing:.14em; color:var(--sub); }
+  p + p { margin-top:2mm; }
+  .lead { font-size:11.5pt; margin-top:4mm; }
+  .vision { margin-top:8mm; padding:6mm 0 6mm 6mm; border-left:1.2mm solid var(--ink); }
+  .vision .my { font-size:19pt; line-height:1.35; }
+  .vision .it { font-size:12pt; color:var(--sub); margin-top:1mm; }
+
+  .fact { margin-top:3mm; display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+  .fact .num { background:var(--paper); border:.2mm solid #d5d7dc; padding:4mm 5mm; }
+  .fact .num b { font-family:"Nanum Myeongjo",serif; font-weight:800; font-size:26pt; line-height:1; letter-spacing:-.03em; }
+  .fact .num span { display:block; font-size:8pt; color:var(--sub); margin-top:1.5mm; }
+  .src { font-size:7.5pt; color:var(--sub); margin-top:2mm; }
+
+  table { width:100%; border-collapse:collapse; margin-top:2mm; }
+  th, td { text-align:left; vertical-align:top; padding:2.4mm 0; border-bottom:.2mm solid #c9ccd3; }
+  th { width:34mm; font-family:"IBM Plex Mono",monospace; font-weight:500; font-size:7.5pt; letter-spacing:.12em; color:var(--sub); padding-top:3mm; }
+  tr:first-child th, tr:first-child td { border-top:.5mm solid var(--ink); }
+  td small { color:var(--sub); font-size:8.5pt; }
+
+  /* 2장: 날짜 */
+  .when { margin-top:5mm; display:flex; align-items:flex-end; gap:6mm; border-bottom:.5mm solid var(--ink); padding-bottom:4mm; }
+  .when .d { font-size:58pt; line-height:.9; }
+  .when .t { font-size:14pt; font-weight:600; line-height:1.35; }
+  .when .t small { display:block; font-size:9pt; color:var(--sub); font-weight:400; }
+  .steps { margin-top:4mm; display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; }
+  .step { background:var(--paper); border:.2mm solid #d5d7dc; padding:4mm; }
+  .step .tm { font-family:"IBM Plex Mono",monospace; font-size:7.5pt; letter-spacing:.06em; color:var(--sub); display:flex; align-items:center; gap:1.6mm; }
+  .step .tm i { width:2.4mm; height:2.4mm; border-radius:50%; display:block; }
+  .step b { display:block; font-family:"Nanum Myeongjo",serif; font-weight:800; font-size:13pt; margin:1.5mm 0 1mm; }
+  .step p { font-size:8.8pt; line-height:1.6; }
+  .opening { font-size:8.5pt; color:var(--sub); margin-top:2.5mm; }
+
+  .tagrow { margin-top:3mm; display:grid; grid-template-columns:100mm 1fr; gap:6mm; align-items:center; }
+  .tagrow p { font-size:9pt; }
+
+  /* 이름표 B 세로 띠형 (확정, 2026-12-11_이름표-새시안.html B안과 같은 모양·크기) — 신청 폼 답을 미리 인쇄한 모습 */
+  .nt { width:100mm; height:70mm; background:#fdfcf9; position:relative; overflow:hidden; display:grid; grid-template-columns:17mm minmax(0,1fr);
+        font-family:"Pretendard","Malgun Gothic",sans-serif; color:var(--ink); line-height:normal;
+        box-shadow:0 0 0 .2mm #bfc2ca, 0 2mm 3mm -2mm rgba(31,42,68,.35); transform:rotate(-1.5deg); }
+  .nt .bh { font-family:"Black Han Sans",sans-serif; font-weight:400; }
+  .nt .side { background:var(--ink); color:#fff; display:flex; flex-direction:column; align-items:center; padding:4mm 0 3.6mm; }
+  .nt .side .mix { writing-mode:vertical-rl; transform:rotate(180deg); font-size:30pt; line-height:1; letter-spacing:.02em; }
+  .nt .side .four { margin-top:auto; display:flex; flex-direction:column; gap:.7mm; }
+  .nt .side .four i { width:7mm; height:1.6mm; display:block; }
+  .nt .main { display:flex; flex-direction:column; padding:3.4mm 4.6mm 3.4mm 4.4mm; }
+  .nt .top { display:flex; align-items:baseline; justify-content:space-between; }
+  .nt .top .wm2 { font-size:10pt; letter-spacing:.03em; }
+  .nt .top .d { font-size:8pt; font-weight:600; color:#3b4560; }
+  .nt .nm { position:relative; height:14.5mm; flex:none; border-bottom:.35mm solid var(--ink); }
+  .nt .nm .lb { position:absolute; left:0; top:1.6mm; }
+  .nt .lb { font-size:8pt; font-weight:600; color:var(--ink); }
+  .nt .lb em { font-style:normal; font-weight:500; color:#3b4560; margin-left:1.2mm; letter-spacing:.06em; }
+  .nt .mjl { display:flex; align-items:flex-start; gap:2mm; height:10.5mm; flex:none; border-bottom:.25mm solid #c9ccd3; }
+  .nt .mjl .lb { flex:none; padding-top:2.2mm; }
+  .nt .gg { margin-top:2mm; flex:1; display:flex; flex-direction:column; gap:1.6mm; }
+  .nt .blk { flex:1; background:var(--t); display:grid; grid-template-columns:22.5mm 1fr; position:relative; }
+  .nt .blk .k { background:var(--c); color:#fff; display:flex; flex-direction:column; justify-content:center; padding-left:2.2mm; gap:.6mm; }
+  .nt .blk .k b { font-family:"Black Han Sans",sans-serif; font-weight:400; font-size:12pt; line-height:1; letter-spacing:.03em; }
+  .nt .blk .k span { font-size:8pt; font-weight:600; line-height:1.15; white-space:nowrap; }
+  .nt .blk .w { position:relative; }
+  .nt .p-name { position:absolute; left:0; bottom:.6mm; white-space:nowrap; font-size:24pt; font-weight:800; line-height:1; }
+  .nt .p-maj { font-size:9.5pt; font-weight:600; padding-top:1.6mm; line-height:1.2; }
+  .nt .p-val { position:absolute; left:2.4mm; right:1mm; top:50%; transform:translateY(-50%); font-size:11pt; font-weight:700; line-height:1.2; }
+  /* 2장이 아래 바닥글과 겹치지 않게 간격을 줄임 */
+  .page:nth-of-type(2) h2 { margin:6mm 0 2.5mm; }
+  .page:nth-of-type(2) .when { margin-top:4mm; }
+  .page:nth-of-type(2) .step p { line-height:1.5; }
+  .page:nth-of-type(2) .tagrow { margin-top:1mm; }
+  .page:nth-of-type(2) .rules { gap:0 6mm; }
+  .page:nth-of-type(2) .rules div { padding:1.8mm 0; }
+  /* 3장 공지 문구 안의 긴 신청 주소가 상자 밖으로 나가지 않게 */
+  .notice { overflow-wrap:anywhere; }
+
+  .rules { margin-top:2mm; display:grid; grid-template-columns:1fr 1fr; gap:2.5mm 6mm; }
+  .rules div { display:flex; gap:2.5mm; font-size:9.2pt; line-height:1.5; padding:2.4mm 0; border-top:.2mm solid #c9ccd3; }
+  .rules div b { font-family:"IBM Plex Mono",monospace; font-weight:600; font-size:8pt; color:var(--sub); flex:none; width:6mm; }
+
+  /* 3장: 부탁 */
+  .ask { margin-top:4mm; display:grid; grid-template-columns:12mm 1fr; gap:0 4mm; padding:5mm 0; border-top:.5mm solid var(--ink); }
+  .ask .n { font-family:"Nanum Myeongjo",serif; font-weight:800; font-size:22pt; line-height:1; }
+  .ask h3 { font-family:"Nanum Myeongjo",serif; font-weight:800; font-size:13pt; letter-spacing:-.02em; margin-bottom:2mm; }
+  .ask ul { list-style:none; }
+  .ask li { padding-left:4mm; position:relative; font-size:9.4pt; line-height:1.65; }
+  .ask li::before { content:""; position:absolute; left:0; top:2.6mm; width:1.6mm; height:.25mm; background:var(--ink); }
+  .notice { margin-top:2.5mm; background:var(--paper); border:.2mm solid #d5d7dc; padding:3.5mm 4.5mm; font-size:9.2pt; line-height:1.7; }
+  .notice .lb { font-family:"IBM Plex Mono",monospace; font-size:7pt; letter-spacing:.14em; color:var(--sub); display:block; margin-bottom:1mm; }
+  .contact { position:absolute; left:20mm; right:20mm; bottom:20mm; border-top:.5mm solid var(--ink); padding-top:4mm;
+             display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; font-size:9pt; }
+  .contact div span { display:block; font-family:"IBM Plex Mono",monospace; font-size:7pt; letter-spacing:.12em; color:var(--sub); }
+  .contact div i { display:block; font-style:normal; border-bottom:.2mm solid var(--ink); height:7mm; margin-top:1mm; }
+
+  @media print { html, body { background:#fff; } .page { margin:0; } }
+</style>
+</head>
+<body>
+<div id="doc"></div>
+<script>
+/* ===== 바꿀 값 ===== */
+const BRAND = { name:"UNIMIX", ko:"유니믹스" };
+const TEAM  = [ ["송재혁","무역학과 4학년"], ["이정규","경영학과 3학년"] ];
+/* ================== */
+const LOGO = `<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="42" height="42" fill="#f36546"/><rect x="54" y="4" width="42" height="42" fill="#4a75ec"/><rect x="4" y="54" width="42" height="42" fill="#f4c63b"/><rect x="54" y="54" width="42" height="42" fill="#2ac892"/></svg>`;
+const HD = (r) => `<div class="hd">${LOGO}<span class="wm">${BRAND.name}</span><span style="font-size:9pt;color:var(--sub)">${BRAND.ko} · 전공을 섞는 대학생 네트워크</span><span class="r">${r}</span></div>`;
+const FT = (n) => `<div class="ft"><span>${BRAND.name} 소개 자료 · 2026년 12월</span><span>${n} / 3</span></div>`;
+
+const TAG = `<div class="nt">
+  <div class="side"><span class="bh mix">MIX</span><span class="four"><i style="background:var(--r)"></i><i style="background:var(--b)"></i><i style="background:var(--y)"></i><i style="background:var(--g)"></i></span></div>
+  <div class="main">
+    <div class="top"><span class="bh wm2">${BRAND.name}</span><span class="d">12.30 수 18:30</span></div>
+    <div class="nm"><span class="lb">이름<em>NAME</em></span><span class="p-name">지수</span></div>
+    <div class="mjl"><span class="lb">전공<em>MAJOR</em></span><span class="p-maj">무역학과</span></div>
+    <div class="gg">
+      <div class="blk" style="--c:var(--b);--t:#e7edfd"><span class="k"><b>GIVE</b><span>줄 수 있는 것<br>I can offer</span></span><span class="w"><span class="p-val">영어 회화</span></span></div>
+      <div class="blk" style="--c:var(--r);--t:#fde9e3"><span class="k"><b>GET</b><span>얻고 싶은 것<br>I'm looking for</span></span><span class="w"><span class="p-val">앱 만들 개발자</span></span></div>
+    </div>
+  </div></div>`;
+
+document.getElementById('doc').innerHTML = `
+<section class="page">
+  ${HD("ABOUT")}
+  <p class="no">01 · 무엇을, 왜</p>
+  <h1 class="my">다른 전공 학생과 유학생이<br>만나는 자리를 엽니다</h1>
+  <p class="lead">${BRAND.name}는 다른 전공 학생과 외국인 유학생이 만나, 스터디·프로젝트·언어 교환 같은 모임을 직접 만들도록 돕는 학생 네트워크입니다. 첫 모임은 2026년 12월 30일(수) 단국대학교 죽전캠퍼스에서 엽니다.</p>
+  <div class="vision"><p class="my">전공은 나눠 배워도,<br>사람은 섞여야 한다.</p></div>
+
+  <h2>준비한 이유<small>WHY</small></h2>
+  <p>학과·동아리 활동은 아는 사람 중심이라, 다른 전공 학생을 만날 통로가 거의 없습니다.</p>
+  <div class="fact">
+    <div class="num"><b>3.96</b><span>2011년 입학생 · "주변 사람들과 자주 만난다"</span></div>
+    <div class="num"><b>3.45</b><span>2021년 입학생 · 같은 문항</span></div>
+  </div>
+  <p class="src">출처: 한국교육개발원 조사</p>
+
+  <h2>운영<small>ORGANIZERS</small></h2>
+  <table>
+    ${TEAM.map(t => `<tr><th>${t===TEAM[0]?'운영':''}</th><td><b>${t[0]}</b> · ${t[1]}</td></tr>`).join('')}
+    <tr><th>소속</th><td>단체 소속 없음 <small>— 학생 두 사람이 직접 준비하는 모임이며, 학교 공식 동아리나 외부 단체가 아닙니다.</small></td></tr>
+    <tr><th>참가비</th><td>무료</td></tr>
+  </table>
+  ${FT(1)}
+</section>
+
+<section class="page">
+  ${HD("THE DAY")}
+  <p class="no">02 · 당일 모습</p>
+  <div class="when"><span class="d my">12.30</span><span class="t">수요일 18:30 ~ 20:00<small>18:00부터 입장 · 본 순서 90분 · 단국대 죽전캠퍼스</small></span></div>
+
+  <h2>90분 흐름<small>PROGRAM</small></h2>
+  <div class="steps">
+    <div class="step"><span class="tm"><i style="background:var(--r)"></i>18:30 – 19:10</span><b>테이블 대화</b><p>관심사별 8명 테이블에 앉아 질문 카드로 대화를 시작합니다. 처음 10분은 모임 소개와 참가 규칙·개인정보 안내입니다.</p></div>
+    <div class="step"><span class="tm"><i style="background:var(--b)"></i>19:10 – 19:50</span><b>자유 교류</b><p>자리를 풀고 이름표의 GIVE / GET을 보며 맞는 사람을 찾아갑니다. 창업·취업·스터디·언어 교환·정보 공유 구역으로 나뉩니다. 혼자 있는 학생은 운영진이 먼저 다른 무리에 이어 줍니다.</p></div>
+    <div class="step"><span class="tm"><i style="background:var(--g)"></i>19:50 – 20:00</span><b>모임 등록</b><p>그 자리에서 생긴 스터디·프로젝트·언어 교환 모임을 QR로 등록합니다. 운영진이 단톡방과 다음 장소를 돕습니다.</p></div>
+  </div>
+
+  <h2>이름표 — GIVE와 GET 두 칸<small>NAME TAG</small></h2>
+  <div class="tagrow">
+    <div style="padding:2mm">${TAG}</div>
+    <div>
+      <p><b>GIVE</b> · 줄 수 있는 것<br><b>GET</b> · 얻고 싶은 것</p>
+      <p style="margin-top:3mm">예를 들어 기획할 수 있고 개발자가 필요한 학생과, 개발할 수 있고 기획자가 필요한 학생이 이름표를 보고 서로를 찾습니다. 영어를 줄 수 있는 유학생과 영어를 배우고 싶은 한국 학생도 마찬가지입니다.</p>
+      <p style="margin-top:3mm">이름표는 신청 폼 답으로 미리 인쇄해 목걸이 케이스에 넣고, 현장 신청자만 펜으로 씁니다.</p>
+      <p class="src" style="margin-top:2mm">실제 크기 100 × 70 mm · 예시 인물은 가상</p>
+    </div>
+  </div>
+
+  <h2>안전 규칙<small>RULES</small></h2>
+  <div class="rules">
+    <div><b>01</b><span>술 없는 자리입니다. 음료와 간단한 다과만 둡니다.</span></div>
+    <div><b>02</b><span>괴롭힘은 금지하며, 운영진이 신고를 받아 바로 대응합니다.</span></div>
+    <div><b>03</b><span>이성적 접근을 금지합니다.</span></div>
+    <div><b>04</b><span>개인정보는 동의를 받아 수집하고, 마지막 참석일부터 1년(참석하지 않았으면 신청일부터 1년), 처음 신청일부터 최대 3년 보관합니다.</span></div>
+  </div>
+  ${FT(2)}
+</section>
+
+<section class="page">
+  ${HD("REQUEST")}
+  <p class="no">03 · 부탁드리는 것</p>
+  <h1 class="my" style="font-size:22pt">두 가지를 여쭙고자 합니다</h1>
+
+  <div class="ask"><span class="n">1</span><div>
+    <h3>강의실 사용</h3>
+    <ul>
+      <li>일시: 2026년 12월 30일(수) 17:00 ~ 20:30 (준비·정리 포함, 17:30부터도 괜찮습니다)</li>
+      <li>인원: 100명 이상 (사전 참가 신청이 끝나는 12월 24일 뒤 확정)</li>
+      <li>필요한 곳: 책상과 의자를 옮길 수 있는 강의실 (책상 4개를 붙여 8명 테이블을 만듭니다)</li>
+      <li>음식: 병 음료와 개별 포장 과자만 둡니다. 술은 없습니다.</li>
+      <li>끝난 뒤: 시작 전에 찍은 사진대로 책상을 원래 자리에 되돌리고, 쓰레기를 분리해 정리합니다.</li>
+    </ul>
+  </div></div>
+
+  <div class="ask"><span class="n">2</span><div>
+    <h3>수업·학과 공지</h3>
+    <ul><li>수업 공지나 학과 단체방에 아래 문구를 한 번 전해 주실 수 있을지 여쭙습니다. 그대로 쓰셔도 되고 줄이셔도 됩니다.</li></ul>
+    <div class="notice"><span class="lb">공지 문구</span>[공지] 기말고사 끝나고 12-30(수) 18:30, 전공 상관없이 다른 과 학생·유학생을 만나는 무료 네트워크 모임 UNIMIX가 죽전캠퍼스에서 열립니다. 시험 기간에도 참가 신청만 미리 해 두면 됩니다. 참가 신청: https://docs.google.com/forms/d/e/1FAIpQLSd8WgYSBXaaplnbtxhmHF4RMC307EVzj63r7DrVt1T85HT-uQ/viewform</div>
+  </div></div>
+
+  <div class="ask"><span class="n">·</span><div>
+    <h3>비용</h3>
+    <ul><li>학교에 비용을 요청드리는 것이 아닙니다. 인쇄·물품 등 약 25만 원(신청 120~179명 구간 기준)은 운영진이 부담하고, 음료·다과(약 15만 원)는 학교 앞 가게와 기업의 물품 후원을 찾고 있습니다. 후원이 되지 않으면 운영진이 함께 부담합니다.</li></ul>
+  </div></div>
+
+  <div class="contact">
+    <div><span>운영 · ORGANIZERS</span><b style="display:block;margin-top:1.5mm;font-size:10pt">송재혁 · 무역학과 4학년</b><b style="display:block;font-size:10pt">이정규 · 경영학과 3학년</b></div>
+    <div><span>회신 · REPLY</span><b style="display:block;margin-top:1.5mm;font-size:10pt;font-weight:500">보내 드린 메일에 답장 주시면<br>바로 연락드리겠습니다.</b><b style="display:block;margin-top:1.5mm;font-size:10pt">unimix.meetup@gmail.com</b></div>
+  </div>
+  ${FT(3)}
+</section>`;
+</script>
+</body>
+</html>
